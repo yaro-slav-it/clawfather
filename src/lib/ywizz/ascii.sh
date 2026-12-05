@@ -38,7 +38,7 @@ draw_banner_frame() {
     local r="$RESET"
 
     local ver="${CLAWFATHER_VERSION:-v1.1}"
-    local footer_text="${ver} by: RussianRoulette84"
+    local footer_text="${ver} by: yaro-slav-it"
     local footer_suffix=""
     if [ -n "${BANNER_ANIMATE_FRAME:-}" ] && [ ${#GENERATED_PALETTE[@]} -gt 0 ]; then
         local p_len=${#GENERATED_PALETTE[@]}

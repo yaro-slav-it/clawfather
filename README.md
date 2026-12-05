@@ -29,7 +29,7 @@ ClawFather is an **easy**, **secure**, and **customizable** way to install OpenC
 
 Run this in terminal:
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/RussianRoulette84/clawfather/master/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/yaro-slav-it/clawfather/master/install.sh)
 ```
 
 And it will do EVERYTHING with tons of options to pick from ;)
